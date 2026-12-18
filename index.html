@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Expense journal</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="Bootstrap/css/bootstrap.css" rel="stylesheet">
+</head>
+<body>
+    
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <h2>💰 Expense Journal</h2>
+            <p>Manage your money</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html" class="active">🏠 Dashboard</a>
+            <a href="add-expense.html">➕ Add Expense</a>
+            <a href="expense-History.html">📋 Expense History</a>
+            <a href="categories.html">🏷️ Categories</a>
+            <a href="about.html">ℹ️ About</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Track thoughtfully.</p>
+            <p>Spend mindfully.</p>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN DASHBOARD -->
+    <main class="main-content">
+
+        <!-- WELCOME SECTION -->
+        <header class="dashboard-header">
+         <div class="welcome-text">
+             <p class="welcome-label">YOUR FINANCIAL OVERVIEW</p>
+             <h1>Welcome Back!</h1>
+                 <p>Keep track of your spending and manage your money wisely.</p>
+        </div>
+
+        <a href="add-expense.html" class="add-btn">
+             + Add New Expense
+            </a>
+        </header>
+
+
+        <!-- SUMMARY CARDS -->
+        <section class="dashboard-cards">
+
+            <div class="summary-card blue-card">
+                <div class="card-icon">💰</div>
+                <p>Total Expense</p>
+                <h2 id="totalExpense">₹0.00</h2>
+                <small>Overall spending</small>
+            </div>
+
+            <div class="summary-card green-card">
+                <div class="card-icon">📅</div>
+                <p>This Month</p>
+                <h2 id="monthlyExpense">₹0.00</h2>
+                <small>Monthly spending</small>
+            </div>
+
+            <div class="summary-card orange-card">
+                <div class="card-icon">💳</div>
+                <p>Transactions</p>
+                <h2 id="totalTransactions">0</h2>
+                <small>Total records</small>
+            </div>
+
+            <div class="summary-card purple-card">
+                <div class="card-icon">🏷️</div>
+                <p>Categories</p>
+                <h2 id="totalCategories">0</h2>
+                <small>Expense types</small>
+            </div>
+
+        </section>
+
+
+        <!-- RECENT EXPENSES -->
+        <section class="recent-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Recent Expenses</h2>
+                    <p>Your saved expense records</p>
+                </div>
+
+                <a href="expense-History.html">View All →</a>
+            </div>
+
+            <div class="table-responsive">
+                <table class="table recent-table">
+                    <thead>
+                        <tr>
+                            <th>Merchant</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Category</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="expensesTable"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="dashboard-footer">
+            <p>© 2026 My Expense Journal. Made with care.</p>
+        </footer>
+
+    </main>
+
+</div>
+<script src="JavaScript/script.js"></script>
+
+</body>
+</html>

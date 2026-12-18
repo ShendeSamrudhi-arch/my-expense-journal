@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Expense journal</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="Bootstrap/css/bootstrap.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <h2>💰 Expense Journal</h2>
+            <p>Manage your money</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="add-expense.html">➕ Add Expense</a>
+            <a href="expense-History.html">📋 Expense History</a>
+            <a href="categories.html" class="active">🏷️ Categories</a>
+            <a href="about.html">ℹ️ About</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Track thoughtfully.</p>
+            <p>Spend mindfully.</p>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+<main class="main-content">
+
+    <!-- PAGE HEADER -->
+    <header class="dashboard-header">
+        <div>
+            <h1>Expense Categories</h1>
+            <p>Organize and explore your spending categories.</p>
+        </div>
+
+        <a href="add-expense.html" class="add-btn">
+            + Add Expense
+        </a>
+    </header>
+
+    <!-- CATEGORY CARDS -->
+    <section class="category-section">
+
+        <div class="section-heading">
+            <div>
+                <h2>All Categories</h2>
+                <p>Explore your expense types.</p>
+            </div>
+        </div>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+            <div class="category-icon">🍔</div>
+            <h3>Food</h3>
+            <p>Food and dining expenses</p>
+            <h4 id="foodTotal">₹0.00</h4>
+            <small>Total spent</small>
+            <p>Transactions: <span id="foodCount">0</span></p>
+            <div class="expense-progress-track">
+            <div class="progress-fill" id="foodProgress"></div>
+            </div>
+                <p id="foodPercentage">0%</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🚗</div>
+                <h3>Travel</h3>
+                <p>Transport and travel expenses</p>
+                <h4 id="travelTotal">₹0.00</h4>
+                <small>Total spent</small>
+                <p>Transactions: <span id="travelCount">0</span></p>
+                <div class="expense-progress-track">
+                <div class="progress-fill" id="travelProgress"></div>
+                </div>
+                    <p id="travelPercentage">0%</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">🛍️</div>
+                <h3>Shopping</h3>
+                <p>Shopping and personal items</p>
+                <h4 id="shoppingTotal">₹0.00</h4>
+                <small>Total spent</small>
+                <p>Transactions: <span id="shoppingCount">0</span></p>
+                <div class="expense-progress-track">
+                <div class="progress-fill" id="shoppingProgress"></div>
+                </div>
+                    <p id="shoppingPercentage">0%</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">📚</div>
+                <h3>Education</h3>
+                <p>Books and learning expenses</p>
+                <h4 id="educationTotal">₹0.00</h4>
+                <small>Total spent</small>
+                <p>Transactions: <span id="educationCount">0</span></p>
+                <div class="expense-progress-track">
+                <div class="progress-fill" id="educationProgress"></div>
+                </div>
+                    <p id="educationPercentage">0%</p>
+            </div>
+
+            <div class="category-card">
+                <div class="category-icon">📌</div>
+                <h3>Other</h3>
+                <p>Other daily expenses</p>
+                <h4 id="otherTotal">₹0.00</h4>
+                <small>Total spent</small>
+                <p>Transactions: <span id="otherCount">0</span></p>
+                <div class="expense-progress-track">
+                <div class="progress-fill" id="otherProgress"></div>
+                </div>
+                    <p id="otherPercentage">0%</p>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+    </div>
+   <script src="JavaScript/script.js"></script>
+    </body>
+    </html>

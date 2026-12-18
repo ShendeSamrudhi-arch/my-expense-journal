@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Expense journal</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="Bootstrap/css/bootstrap.css" rel="stylesheet">
+</head>
+<body>
+ 
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <h2>💰 Expense Journal</h2>
+            <p>Manage your money</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="add-expense.html">➕ Add Expense</a>
+            <a href="expense-History.html" class="active">📋 Expense History</a>
+            <a href="categories.html">🏷️ Categories</a>
+            <a href="about.html">ℹ️ About</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Track thoughtfully.</p>
+            <p>Spend mindfully.</p>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Expense History</h1>
+                <p>View and manage your recorded expenses.</p>
+            </div>
+
+            <a href="add-expense.html" class="add-btn">
+                + Add Expense
+            </a>
+        </header>
+
+        <!-- HISTORY TABLE -->
+        <section class="recent-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>All Transactions</h2>
+                    <p>Your complete expense records</p>
+                </div>
+            </div>
+
+            <div class="table-responsive">
+
+
+<!-- TRANSACTION SUMMARY -->
+<div class="history-summary">
+
+    <div class="history-card">
+        <p>Total Expenses</p>
+        <h2 id="historyTotalAmount">₹0.00</h2>
+    </div>
+
+    <div class="history-card">
+        <p>Total Transactions</p>
+        <h2 id="historyTransactionCount">0</h2>
+    </div>
+
+    <div class="history-card">
+        <p>Highest Expense</p>
+        <h2 id="historyHighestAmount">₹0.00</h2>
+    </div>
+
+</div>
+
+<div class="history-filters">
+
+    <div class="search-box">
+        <input
+            type="text"
+            id="searchExpense"
+            placeholder="Search by merchant name..."
+        >
+    </div>
+
+    <div class="filter-box">
+        <select id="filterCategory">
+            <option value="All">All Categories</option>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Education">Education</option>
+            <option value="Other">Other</option>
+        </select>
+    </div>
+
+</div>
+
+
+                <table class="table recent-table">
+                    <thead>
+                        <tr>
+                            <th>Merchant</th>
+                            <th>Amount</th>
+                            <th>Date</th>
+                            <th>Category</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="expensesTable">
+                    </tbody>
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+</div>
+
+<script src="JavaScript/script.js"></script>
+</body>
+</html>
+
+
+
+    

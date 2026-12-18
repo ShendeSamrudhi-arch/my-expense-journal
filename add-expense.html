@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Expense journal</title>
+    <link rel="stylesheet" href="CSS/style.css">
+    <link href="Bootstrap/css/bootstrap.css" rel="stylesheet">
+</head>
+<body>
+
+
+<div class="dashboard-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="brand">
+            <h2>💰 Expense Journal</h2>
+            <p>Manage your money</p>
+        </div>
+
+        <nav class="sidebar-nav">
+            <a href="index.html">🏠 Dashboard</a>
+            <a href="add-expense.html" class="active">➕ Add Expense</a>
+            <a href="expense-History.html">📋 Expense History</a>
+            <a href="categories.html">🏷️ Categories</a>
+            <a href="about.html">ℹ️ About</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Track thoughtfully.</p>
+            <p>Spend mindfully.</p>
+        </div>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="dashboard-header">
+            <div>
+                <h1>Add New Expense</h1>
+                <p>Record your daily spending easily.</p>
+            </div>
+        </header>
+
+        <section class="expense-form-section">
+
+            <h2>Expense Details</h2>
+            <p>Enter the information below.</p>
+
+            <form id="expenseForm" class="expense-form">
+
+                <p id="successMessage" style="display:none; color:green; margin-top:15px;">
+</p>
+
+                <div class="form-group">
+                    <label>Merchant Name</label>
+                    <input type="text" name="merchant"
+                        class="form-control"
+                        placeholder="Enter merchant name" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Amount (₹)</label>
+                        <input type="number" name="amount"
+                            class="form-control"
+                            placeholder="Enter amount"
+                            min="0.01" step="0.01" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Date</label>
+                        <input type="date" name="date"
+                            class="form-control" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Category</label>
+                    <select name="category" class="form-control" required>
+                        <option value="" selected disabled>
+                            Select Category
+                        </option>
+                        <option>Food</option>
+                        <option>Travel</option>
+                        <option>Shopping</option>
+                        <option>Education</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+                
+<div class="form-buttons">
+
+    <button type="submit" class="save-btn">
+        Save Expense
+    </button>
+
+    <button type="reset" class="reset-btn">
+        Reset Form
+    </button>
+
+</div>
+
+
+            </form>
+        </section>
+
+    </main>
+</div>
+
+<script src="JavaScript/script.js"></script>
+</body>
+</html>
